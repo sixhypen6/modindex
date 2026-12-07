@@ -1,1 +1,26 @@
-
+{
+  "version": 1,
+  "mods": [
+    {
+      "id": "console-and-fixes",
+      "name": "RUN CONSOLE + MISC FIXES",
+      "author": "runegunmodloader",
+      "glyph": ">_",
+      "color": "#c9b8ff",
+      "description": "Curated utility pack: the local run console plus desktop settings fixes.",
+      "tags": ["Utilities", "Console", "Quality of Life"],
+      "bundled": ["local-console", "misc-fixes"]
+    },
+    {
+      "id": "shredder",
+      "name": "SHREDDER",
+      "author": "sixhypen6",
+      "glyph": "ᛃ",
+      "color": "#7a62bd",
+      "description": "A void-saw character mod with custom weapon behavior and Saloon appearance.",
+      "tags": ["Characters", "Gameplay", "Weapons"],
+      "repo": "https://github.com/sixhypen6/modshredder",
+      "branch": "main"
+    }
+  ]
+}

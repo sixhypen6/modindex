@@ -20,7 +20,20 @@
       "description": "A void-saw character mod with custom weapon behavior and Saloon appearance.",
       "tags": ["Characters", "Gameplay", "Weapons"],
       "repo": "https://github.com/sixhypen6/modshredder",
-      "branch": "main"
+      "branch": "main",
+      "mainFile": "shredder/mod.js"
+    },
+    {
+      "id": "necromancer",
+      "name": "REANIMATOR",
+      "author": "sixhypen6",
+      "glyph": "ᚻ",
+      "color": "#8a86a0",
+      "description": "Raises slain horrors as ghost thralls that fight beside the Reanimator.",
+      "tags": ["Characters", "Gameplay", "Companions"],
+      "repo": "https://github.com/sixhypen6/modnecromancer",
+      "branch": "main",
+      "mainFile": "necromancer/mod.js"
     }
   ]
 }
